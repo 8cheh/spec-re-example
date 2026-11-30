@@ -1,0 +1,34 @@
+# ---- 数据：体积大且受各自许可约束，只保留下载脚本 ----
+data/
+outputs/
+*.npy
+
+# ---- 模型权重：体积小可入库，但按需保留 ----
+# checkpoints/ 保留
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- 训练日志 ----
+*.log
+!train_full.log
+
+# ---- 报告生成物（可由 build_report.py 重建）----
+*.pdf
+*.docx
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# �м䱸��Ȩ��
+checkpoints/best_20ep_backup.pt
+
